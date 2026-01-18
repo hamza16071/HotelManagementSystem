@@ -1,30 +1,61 @@
-# Hotel Management System (Java – OOP)
+# Hotel Management System (OOP + Unit Testing)
 
 ## Project Overview
-This project implements a Hotel Management System based on a UML class diagram.
-It demonstrates Object-Oriented Programming principles including encapsulation,
-inheritance, polymorphism, defensive programming, and unit testing.
+This project implements a Hotel Management System using Java, strictly following:
+- Object-Oriented Programming principles
+- Clean Code practices
+- Defensive Programming techniques
+- Industry-standard unit testing using JUnit 5
 
-## Features
-- Hotel chain management
-- Multiple hotels and rooms
-- Guest room assignment
-- Reservation handling
-- Prevention of invalid states
-- Unit testing using JUnit
+The system models a hotel chain with hotels, rooms, guests, and reservations.
 
 ## Technologies Used
-- Java (JDK 17)
+- Java (JDK 17+)
 - JUnit Platform Console Standalone
+- Git & GitHub
 
 ## Project Structure
-- domain/ → Core business logic
-- valueobjects/ → Immutable value objects
-- test/ → JUnit test cases
 
-## How to Compile
+# Hotel Management System (OOP + Unit Testing)
+
+## Project Overview
+This project implements a Hotel Management System using Java, strictly following:
+- Object-Oriented Programming principles
+- Clean Code practices
+- Defensive Programming techniques
+- Industry-standard unit testing using JUnit 5
+
+The system models a hotel chain with hotels, rooms, guests, and reservations.
+
+## Technologies Used
+- Java (JDK 17+)
+- JUnit Platform Console Standalone
+- Git & GitHub
+
+## Project Structure
+HotelManagementSystem/
+│
+├── src/
+│ ├── domain/
+│ ├── valueobjects/
+│ ├── test/
+│ └── Main.java
+│
+├── lib/
+│ └── junit.jar
+│
+├── .gitignore
+└── README.md
+
+## Build Instructions
+Navigate to the `src` directory and compile:
+
 ```bash
-cd src
-javac -cp "../lib/junit.jar" domain/*.java valueobjects/*.java test/*.java
-## How to Run Tests
+javac -cp "../lib/junit.jar" valueobjects/*.java domain/*.java test/*.java
+
 java -jar ../lib/junit.jar --class-path . --scan-class-path
+
+ ##  Author
+
+Hamza Yousafzai
+Software Engineering
